@@ -1,0 +1,34 @@
+# Large original data files (too large for git)
+mastr_data/
+mastr_visualizations/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large output files
+*.zip
+*.xml
+typenbezeichnung_unique.txt
+typenbezeichnung_mapping.csv
+
+# Notebooks
+.ipynb_checkpoints/
