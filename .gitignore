@@ -1,6 +1,7 @@
 # Large original data files (too large for git)
 mastr_data/
-mastr_visualizations/
+
+# Keep mastr_visualizations/ - it will be included in git
 
 # Python cache
 __pycache__/
