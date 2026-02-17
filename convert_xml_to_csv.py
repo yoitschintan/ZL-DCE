@@ -87,7 +87,7 @@ def main():
         print(f"✗ Directory {DATA_DIR} not found!")
         return
     
-    success_count = 0
+    success_count: int = 0
     for dataset_name, xml_file in XML_FILES.items():
         csv_file = f"{dataset_name}.csv"
         if xml_to_csv(xml_file, csv_file):

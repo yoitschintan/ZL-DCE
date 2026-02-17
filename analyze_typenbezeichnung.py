@@ -40,7 +40,7 @@ with open(output_file, 'w', encoding='utf-8') as f:
     for typ, count in unique_types.items():
         f.write(f"{typ} | Count: {count}\n")
 
-print(f"\n✓ Full list saved to: {output_file}")
+print(f"\n[OK] Full list saved to: {output_file}")
 
 # Analyze patterns - look for common prefixes/models
 print("\n" + "=" * 80)

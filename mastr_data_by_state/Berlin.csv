@@ -1,0 +1,12 @@
+Land,Bundesland,Landkreis,Gemeinde,Postleitzahl,Ort,Laengengrad,Breitengrad,Registrierungsdatum,Inbetriebnahmedatum,EinheitSystemstatus,EinheitBetriebsstatus,Energietraeger,Bruttoleistung,Nettonennleistung,NameWindpark,WindAnLandOderAufSee,Hersteller,Technologie,Typenbezeichnung,Nabenhoehe,Rotordurchmesser,Rotorblattenteisungssystem,Typenbezeichnung_normalized
+84,1401,Berlin,Berlin,13127.0,Berlin,13.435083,52.640806,2019-05-07,2016-09-30,472,35,2497,3370.0,3370.0,Berlin-Pankow,888,1645.0,691,3.4M104,128.0,104.0,,3.4M104
+84,1401,Berlin,Berlin,13127.0,Berlin,13.429789,52.636094,2019-11-13,2008-07-31,472,35,2497,2000.0,2000.0,WP Berlin 1,888,1586.0,691,E-82,138.0,82.0,0.0,E-82
+84,1401,Berlin,Berlin,13127.0,Berlin,13.448052,52.631599,2019-12-17,2015-12-23,472,35,2497,2350.0,2350.0,WP Pankow,888,1586.0,691,E92,138.5,92.0,0.0,E-92
+84,1401,Berlin,Berlin,13127.0,Berlin,13.443702,52.629798,2019-12-17,2015-12-17,472,35,2497,2350.0,2350.0,WP Pankow,888,1586.0,691,E92,138.5,92.0,0.0,E-92
+84,1401,Berlin,Berlin,10557.0,Berlin,,,2020-06-22,2016-06-30,472,38,2497,1.2,1.2,WEA 1 NQT,888,1608.0,692,KD-VK-58,,2.4,0.0,KD-VK-58
+84,1401,Berlin,Berlin,10557.0,Berlin,,,2020-06-22,2016-06-30,472,38,2497,1.2,1.2,WEA 2 NQT,888,1608.0,692,KD-VK-58,,2.4,0.0,KD-VK-58
+84,1401,Berlin,Berlin,13125.0,Berlin,13.495355,52.593936,2021-10-25,2021-10-20,472,35,2497,4200.0,4200.0,Malchow,888,1586.0,691,Enercon EP3E2,160.0,138.0,0.0,EP3
+84,1401,Berlin,Berlin,13125.0,Berlin,13.501463,52.596871,2020-12-21,2014-11-05,472,35,2497,2300.0,2300.0,WP Berlin 2,888,1586.0,691,E-82,138.38,81.0,0.0,E-82
+84,1401,Berlin,Berlin,13629.0,Berlin,,,2021-01-19,2016-10-26,472,35,2497,1.0,1.0,Windkraft Berlin Nonnendammallee 104,888,1608.0,692,VK58,,2.4,0.0,VK58
+84,1401,Berlin,Berlin,13469.0,Berlin,,,2024-10-22,2024-10-16,472,35,2497,1.0,1.0,Windrad-Rz,888,2902.0,691,NG,9.0,1.5,0.0,NG
+84,1401,Berlin,Berlin,13469.0,Berlin,,,2025-04-23,2025-04-23,472,35,2497,0.2,0.2,,888,2902.0,691,Skywind NG,5.0,1.5,0.0,Skywind NG
